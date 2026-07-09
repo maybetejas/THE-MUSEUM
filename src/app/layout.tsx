@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "THE MUSEUM",
-  description: "A Next.js, React, TypeScript, and Tailwind project.",
+  title: "The Museum | Developer Systems Archive",
+  description:
+    "A living collection of full-stack, AI, infrastructure, and security engineering exhibits.",
 };
 
 export default function RootLayout({
